@@ -1,4 +1,4 @@
-#  Financial Analysis Dashboard – Power BI
+# Financial Analysis Dashboard – Power BI
 
 **End-to-end financial analysis dashboard** built with Power BI (Incubator Hub Project).
 
@@ -37,7 +37,6 @@ Despite strong revenue growth between 2024 and 2025, profit margins were compres
 2. **Branch Performance** – Comparison of performance across branches  
 3. **Expense Breakdown** – Detailed analysis of cost drivers  
 4. **Profit & Loss Statement** – Interactive financial statement  
-5. **Key Findings & Recommendations** – Insights and strategic suggestions
 
 ---
 
@@ -51,6 +50,18 @@ Despite strong revenue growth between 2024 and 2025, profit margins were compres
 ---
 
 ## 📷 Dashboard Screenshots
+
+### 1. Executive Overview
+![Executive Overview](01-executive-overview.png)
+
+### 2. Branch Performance
+![Branch Performance](02-branch-performance.png)
+
+### 3. Expense Breakdown
+![Expense Breakdown](03-expense-breakdown.png)
+
+### 4. Profit & Loss Statement
+![Profit and Loss](04-profit-and-loss.png)
 
 ---
 
